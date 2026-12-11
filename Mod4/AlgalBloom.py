@@ -50,7 +50,7 @@ def run_problem(label, alpha, beta, gamma, qC, delta, eps, a0, C0, t_end, fname)
     lines = ax1.get_lines() + ax2.get_lines()
     ax1.legend(lines, [l.get_label() for l in lines], loc="best")
     fig.tight_layout()
-    fig.savefig(f"Mod3\\{fname}_time.png", dpi=200)
+    fig.savefig(f"Mod4\\{fname}_time.png", dpi=200)
 
     fig, ax = plt.subplots(figsize=(6.5, 5))
     ax.plot(a, C, color="tab:purple", label="Trajectory")
@@ -64,7 +64,7 @@ def run_problem(label, alpha, beta, gamma, qC, delta, eps, a0, C0, t_end, fname)
     ax.legend(loc="best")
     ax.grid(alpha=0.3)
     fig.tight_layout()
-    fig.savefig(f"Mod3\\{fname}_phase.png", dpi=200)
+    fig.savefig(f"Mod4\\{fname}_phase.png", dpi=200)
 
 
 def main():
