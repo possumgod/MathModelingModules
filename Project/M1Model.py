@@ -4,7 +4,7 @@ computes:
   K = number of stations passed by a rider who boards at the first station
   S = number of stops the train actually makes on that ride
 in two ways:
-  1. Baseline: deterministic load balance, alighting fractions h_i, the
+  1. Baseline: deterministic load balance, alighting fractions d_i, the
      distribution of K, and E[S] from the request-stop probabilities
   2. Stochastic model: Monte Carlo over individual train runs with Poisson
      boardings and alightings
@@ -79,9 +79,8 @@ def poisson(rng, lam):
         total += k - 1
     return total
 
-
+"""Binomial sample as a sum of Bernoulli trials."""
 def binomial(rng, n, p):
-    """Binomial sample as a sum of Bernoulli trials."""
     if n <= 0 or p <= 0.0:
         return 0
     if p >= 1.0:
